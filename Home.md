@@ -8,7 +8,7 @@ Welcome to the flutter_dojo wiki!
 
 [Flutter Dojo设计之道——利用Github打造完善的开源项目](https://juejin.im/post/6856594295660085255)
 
-[Flutter Dojo设计之道——骚气的闪屏动画是如何实现的]()
+[Flutter Dojo设计之道——骚气的闪屏动画是如何实现的](https://juejin.im/post/6857440683330895886)
 
 [Flutter Dojo设计之道——如何打造一个通用的Dojo页面]()
 
