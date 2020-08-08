@@ -10,5 +10,5 @@ Welcome to the flutter_dojo wiki!
 
 [Flutter Dojo设计之道——骚气的闪屏动画是如何实现的](https://juejin.im/post/6857440683330895886)
 
-[Flutter Dojo设计之道——如何打造一个通用的Dojo页面]()
+[Flutter Dojo设计之道——如何打造一个通用的Playground](https://juejin.im/post/6858050410436001800)
 
