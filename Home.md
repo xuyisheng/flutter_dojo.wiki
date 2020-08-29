@@ -12,3 +12,8 @@ Welcome to the flutter_dojo wiki!
 
 [Flutter Dojo设计之道——如何打造一个通用的Playground](https://juejin.im/post/6858050410436001800)
 
+### 状态管理之路
+
+[FlutterDojo设计之道——状态管理之路（一）](https://juejin.im/post/6864367531055857678)
+
+[FlutterDojo设计之道——状态管理之路（二）](https://juejin.im/post/6865844221111173128)
