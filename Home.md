@@ -21,3 +21,7 @@ Welcome to the flutter_dojo wiki!
 [FlutterDojo设计之道——状态管理之路（三）](https://juejin.im/post/6866948584667873288)
 
 [FlutterDojo设计之道——状态管理之路（四）](https://juejin.im/post/6867686430236377102)
+
+[FlutterDojo设计之道——状态管理之路（五）](https://juejin.im/post/6869618669408747528)
+
+[FlutterDojo设计之道——状态管理之路（六）](https://juejin.im/post/6872153613776060424)
